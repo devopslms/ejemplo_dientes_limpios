@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/API/">
+    <Project Path="Dientes.Limpios.API/Dientes.Limpios.API.csproj" Id="6fc8c8a6-b3a0-46be-b9e9-4b108a373b04" />
+  </Folder>
+  <Folder Name="/Core/">
+    <Project Path="Dientes.Limpios.Aplicacion/Dientes.Limpios.Aplicacion.csproj" Id="f5451482-c710-4c87-a273-1fe9dd35d27a" />
+    <Project Path="Dientes.Limpios.Dominio/Dientes.Limpios.Dominio.csproj" Id="50cd45eb-b8a3-445c-9d48-d562c07836ce" />
+  </Folder>
+  <Folder Name="/Infraestructura/">
+    <Project Path="Dientes.Limpios.Persistencia/Dientes.Limpios.Persistencia.csproj" Id="9689cd65-f1b7-454e-abb8-d0eb8b7043f6" />
+  </Folder>
+  <Folder Name="/Pruebas/">
+    <Project Path="Dientes.Limpios.Pruebas/Dientes.Limpios.Pruebas.csproj" Id="8f11139a-301d-4dbb-906b-48e01e05b317" />
+  </Folder>
+</Solution>
